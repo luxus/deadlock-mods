@@ -1,0 +1,44 @@
+{
+  "id": "commend",
+  "title": "Commend",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "Post-game buttons to commend your team, the enemy, everyone, or to return commends.\n\n- Four buttons on the Team, Scoreboard and MVP post-game screens: Team, Enemy, All, Return\n- Optional \"Mute commend sounds\" toggle to silence send and receive UI sounds\n- A \"Commend\" tab in [CompLock HUD++](https://deadlockconfig.com/), or an ADDONS window in the Esc menu without HUD++\n- \"Reset Commend\" on the right of the settings foot puts the toggles back to their defaults\n- Toggle descriptions appear as a tooltip on hover, like HUD++'s own rows\n- Written from scratch; contains no code or assets from other commend mods",
+  "descriptionFormat": "markdown",
+  "author": "luxus",
+  "homepageUrl": "https://github.com/luxus/deadlock-mods/tree/main/mods/commend",
+  "contentType": "hud",
+  "tags": [
+    "hud",
+    "commend",
+    "post-game",
+    "complock",
+    "hudpp"
+  ],
+  "images": [
+    "../images/commend.svg"
+  ],
+  "releaseHistoryUrl": "../history/commend.json",
+  "release": {
+    "id": "2.0.2",
+    "contentRevision": "sha256-d300918adbf94a64",
+    "version": "2.0.2",
+    "artifacts": [
+      {
+        "id": "commend-vpk",
+        "filename": "commend-2.0.2.vpk",
+        "format": "vpk",
+        "download": {
+          "url": "../files/commend-2.0.2.vpk"
+        },
+        "size": 237970,
+        "hashes": {
+          "sha256": "d300918adbf94a647bdc5c8553f42525456376b5dd325b35b8077ec2e077ad6a"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}

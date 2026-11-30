@@ -1,8 +1,8 @@
 #!/bin/sh
 # usage: sh tools/release.sh <mod-id> <version> [artifact]
 #
-#   sh tools/release.sh deadlock-commend 2.0.1 mods/deadlock-commend/build/deadlock-commend.vpk
-#   sh tools/release.sh deadlock-lobby-ranks 0.2.3 mods/deadlock-lobby-ranks/build/deadlock-lobby-ranks-0.2.3.zip
+#   sh tools/release.sh commend 2.0.2 mods/commend/build/commend.vpk
+#   sh tools/release.sh lobby-ranks 0.2.4 mods/lobby-ranks/build/lobby-ranks-0.2.4.zip
 #   sh tools/release.sh improved-quickbuy 1.0.5
 #
 # A release is one commit: the artifact lands in site/files/, the listing is
@@ -11,7 +11,7 @@
 # Quickbuy writes its with tools/changelog.sh; the others are hand-written).
 # improved-quickbuy takes its artifact from its release/ store (base64 and
 # sha256); every other mod takes the artifact you built: sh tools/ci.sh, and
-# lobby-ranks also mods/deadlock-lobby-ranks/tools/zip.sh. Push, then tag
+# lobby-ranks also mods/lobby-ranks/tools/zip.sh. Push, then tag
 # <mod-id>-v<version>; the release workflow cuts the GitHub release from it.
 set -e
 cd "$(dirname "$0")/.."

@@ -1,0 +1,45 @@
+{
+  "id": "profile-links",
+  "title": "Profile Links",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "[Statlocker](https://statlocker.gg/) and [DeadChaps](https://www.deadchaps.gg/) buttons plus a rank badge where you inspect one player: their profile page, the player card, and the post-game scoreboard. Not the Escape menu list — that is Lobby Ranks.\n\n- Buttons that open the player's Statlocker and DeadChaps pages\n- A rank badge from the public Deadlock API, beside the buttons\n- On the post-game scoreboard the logos sit in a slot after each player's stats row, next to the name\n- One \"Profile links\" toggle in settings (on by default)\n- A \"Profile Links\" tab in [CompLock HUD++](https://deadlockconfig.com/), or an ADDONS window in the Esc menu without HUD++\n- \"Reset Profile Links\" on the right of the settings foot puts the toggle back to the default\n- Toggle descriptions appear as a tooltip on hover, like HUD++'s own rows\n- Written from scratch; contains no code from the previous Profile Links pak",
+  "descriptionFormat": "markdown",
+  "author": "luxus",
+  "homepageUrl": "https://github.com/luxus/deadlock-mods/tree/main/mods/profile-links",
+  "contentType": "hud",
+  "tags": [
+    "hud",
+    "profile",
+    "statlocker",
+    "deadchaps",
+    "complock",
+    "hudpp"
+  ],
+  "images": [
+    "../images/profile-links.svg"
+  ],
+  "releaseHistoryUrl": "../history/profile-links.json",
+  "release": {
+    "id": "2.0.4",
+    "contentRevision": "sha256-7d2cf2eada954647",
+    "version": "2.0.4",
+    "artifacts": [
+      {
+        "id": "profile-links-vpk",
+        "filename": "profile-links-2.0.4.vpk",
+        "format": "vpk",
+        "download": {
+          "url": "../files/profile-links-2.0.4.vpk"
+        },
+        "size": 287014,
+        "hashes": {
+          "sha256": "7d2cf2eada9546473416157c09fc04a701f0257ac62fea09f9f576c0131a5efc"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}

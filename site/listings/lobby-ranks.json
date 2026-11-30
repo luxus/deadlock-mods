@@ -1,0 +1,44 @@
+{
+  "id": "lobby-ranks",
+  "title": "Lobby Ranks",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "Rank badges next to every player in the Escape menu player list. The screens where you inspect one player are Profile Links.\n\n- A rank badge per player, from the [deadlock-api.com](https://deadlock-api.com/) rank image\n- Party markers (optional): coloured person icons left of the rank for players on the same team who are Steam friends, via deadlock-api.com and the [party bridge page](https://luxus.github.io/deadlock-mods/party/)\n- Silent Esc-menu probing with `ContextMenuManager` masked so no popups flash on screen\n- Two paks installed together in load order: the list layout and script (pak01) and an entry hook that exposes account ids (pak02)\n- A \"Lobby Ranks\" tab in [CompLock HUD++](https://deadlockconfig.com/), or an ADDONS window in the Esc menu without HUD++\n- Written from scratch, MIT",
+  "descriptionFormat": "markdown",
+  "author": "luxus",
+  "homepageUrl": "https://github.com/luxus/deadlock-mods/tree/main/mods/lobby-ranks",
+  "contentType": "hud",
+  "tags": [
+    "hud",
+    "lobby",
+    "ranks",
+    "complock",
+    "hudpp"
+  ],
+  "images": [
+    "../images/lobby-ranks.svg"
+  ],
+  "releaseHistoryUrl": "../history/lobby-ranks.json",
+  "release": {
+    "id": "0.2.4",
+    "contentRevision": "sha256-66cae550c12d2fdc",
+    "version": "0.2.4",
+    "artifacts": [
+      {
+        "id": "lobby-ranks-zip",
+        "filename": "lobby-ranks-0.2.4.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/lobby-ranks-0.2.4.zip"
+        },
+        "size": 35006,
+        "hashes": {
+          "sha256": "66cae550c12d2fdcc4f019f9fe445bea006643361b65d316f19ffe3420b9a0a5"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}
